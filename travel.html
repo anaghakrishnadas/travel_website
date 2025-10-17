@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <link rel="stylesheet" href="boot_link/css/bootstrap.css">
+    <link rel="stylesheet" href="travel.css">
+    <!-- for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+<body>
+
+        <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="travel.html">Travel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="travel.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#book">Book</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallary">Gallary</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Home -->
+    <div class="home" id="home">
+        <div class="content">
+            <h5>Welcome To World</h5>
+            <h1>Visit</h1><br><br>
+            <!-- <p>Explore journeys, unforgettable travel moments.</p> -->
+            <a href="#book">Book Place</a>
+        </div>
+    </div>
+
+    <!-- About -->
+     <div class="about" id="about">
+        <div class="container">
+            <div class="about-txt">
+                <h1>About</h1>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                <div class="card">
+                    <img src="images/About.webp" alt="">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <h2>Your Journey Begins With Us</h2> <br>
+                <p>Welcome to our travel world, where every journey is more than just a destination—it’s a story waiting to be told. We are passionate travelers driven by a deep curiosity to explore the beauty, diversity, and culture of our incredible planet. This website was born out of a desire to share not only our adventures but also to inspire others to step outside their comfort zones and experience the world with open hearts and curious minds. Whether you're a solo traveler seeking offbeat paths, a couple planning a romantic escape, or a family dreaming of unforgettable holidays, our content is crafted to guide and excite you.From hidden gems tucked away in remote corners to detailed city guides, travel hacks, food experiences, budget tips, and stunning travel photography, our goal is to provide everything you need to make your next journey smooth and memorable. We believe in slow, meaningful travel that respects local cultures, supports communities, and leaves a positive footprint. Through our stories, itineraries, and honest recommendations, we hope to help you not just travel the world—but truly experience it. So, pack your curiosity, follow us on this adventure, and let’s make travel a transformative experience together.</p>
+                <button>Read More</button>
+            </div>
+            </div>
+        </div>
+     </div>
+
+
+    <!-- Book -->
+    <div class="book" id="book">
+        <div class="container">
+            <h1>Book</h1>
+        </div>
+        <div class="row">
+            <!-- left side : Image -->
+            <div class="col-md-6">
+                <div class="card">
+                    <img src="images/image (10).png" alt="Book">
+                </div>
+            </div>
+              <!-- Right side : Form -->
+            <div class="col-md-6">
+                <form action="#">
+                    <input class="form-control " type="text" placeholder="Where To Go" aria-label=".form-control-lg example"><br>
+                    <input class="form-control" type="text" placeholder="How Many Days" aria-label="default input example"><br>
+                    <input class="form-control " type="date" placeholder="Arrivals" aria-label=".form-control-sm example"><br>
+                    <input class="form-control" type="date" placeholder="Leaving" aria-label=".form-control-sm example"><br>
+                    <textarea class="form-control" name="text" placeholder="Enter Your Name & Detailes" id="exampleFormControlTextarea1" rows="5"></textarea><br>
+                    <input class="submit" type="submit" value="Book Now">
+                </form>
+            
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Packages -->
+    <div class="packages" id="packages">
+        <div class="container">
+            <div class="package-main">
+                <h1>Packages</h1>
+            </div>
+            <div class="row">
+                <!-- First row - First Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/uk.png" alt="UK">
+                        <div class="card-body">
+                            <h3>United Kingdom</h3>
+                            <p>The United Kingdom, rich in history and tradition, offers timeless charm.</p>
+                            <h6>Price : 20000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- First row - Second Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/france.png" alt="france">
+                        <div class="card-body">
+                            <h3>France</h3>
+                            <p>France, a land of elegance, rich culture, and timeless beauty. Magnifique!</p>
+                            <h6>Price : 30000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- First row - Third Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/pakistan.png" alt="pakisthan">
+                        <div class="card-body">
+                            <h3>Pakisthan</h3>
+                            <p>Pakistan, a land of vibrant traditions, majestic mountains, and warm hospitality.</p>
+                            <h6>Price : 25000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Row started-->
+             <div class="row">
+                <!-- Second row - First Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/italy.png" alt="italy">
+                        <div class="card-body">
+                            <h3>Italy</h3>
+                            <p>Italy, a land of timeless art, rich history, and mouthwatering cuisine.</p>
+                            <h6>Price : 35000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second row - Second Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/india.png" alt="india">
+                        <div class="card-body">
+                            <h3>India</h3>
+                            <p>India, a vibrant land of diverse cultures, ancient traditions, and timeless beauty.</p>
+                            <h6>Price : 35000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Second row - Third Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/us.png" alt="US">
+                        <div class="card-body">
+                            <h3>United State</h3>
+                            <p>The United States, a land of innovation, freedom, and iconic landmarks.</p>
+                            <h6>Price : 30000</h6> <br>
+                            <a href="#book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Gallary -->
+    <div class="gallary" id="gallary">
+        <div class="container">
+            <div class="gallary-txt">
+                <h1>Gallary</h1>
+            </div>
+            <div class="row">
+                <!-- First row - First Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g1.png" alt="g1-image">
+                    </div>
+                </div>
+
+                <!-- First row - Second Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g2.png" alt="g2-image">
+                    </div>
+                </div>
+            
+
+                <!-- First row - Third Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g3.png" alt="g3-image">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second row started -->
+            <div class="row">
+                <!-- First row - First Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g4.png" alt="g4-image">
+                    </div>
+                </div>
+
+                <!-- First row - Second Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g5.png" alt="g5-image">
+                    </div>
+                </div>
+
+                <!-- First row - Third Image -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/g6.png" alt="g6-image">
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Contact Us -->
+    <div class="contact" id="contact">
+        <div class="container">
+            <div class="contact-txt">
+                <h1>Contact Us</h1> <br><br>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Email</label>
+                        <input type="text" class="form-control" id="email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password">
+                        
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleFormControlTextarea1" class="form-label">Message</label>
+                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                        <input class="submit" type="submit" value="Submit">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125218.54684735388!2d75.72841332197618!3d11.255555506749628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65938563d4747%3A0x32150641ca32ecab!2sKozhikode%2C%20Kerala!5e0!3m2!1sen!2sin!4v1749638667084!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer id="footer">
+      <h1>Travel</h1>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Temporibus fugiat, ipsa quos nulla qui alias.</p>
+      <div class="social-links">
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+      <div class="copyright">
+        <p>Copyright © 2024 Travels Pvt Ltd. | All rights reserved</p>
+      </div>
+    </footer>
+      
+    <link rel="stylesheet" href="boot_link/js/bootstrap.js">
+</body>
+</html>
